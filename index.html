@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noida International University</title>
+  </head>
+  <body style="background-image: url(niu.jpeg); background-size: cover">
+    <div>
+      <h2 style="text-align: center; color: #333">NIU Registration</h2>
+
+      <form
+        style="
+          width: 300px;
+          margin: auto;
+          padding: 20px;
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          background-color: #f9f9f9;
+        "
+      >
+        <label
+          for="username"
+          style="display: block; margin-bottom: 8px; font-weight: bold"
+          >Username:</label
+        >
+        <input
+          type="text"
+          id="username"
+          name="username"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+          "
+          placeholder="Required more than 5 characters"
+        />
+
+        <label
+          for="email"
+          style="display: block; margin-bottom: 8px; font-weight: bold"
+          >Email:</label
+        >
+        <input
+          type="email"
+          id="email"
+          name="email"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+          "
+          placeholder="Required more than 5 characters"
+          required
+        />
+
+        <label
+          for="password"
+          style="display: block; margin-bottom: 8px; font-weight: bold"
+          >Password:</label
+        >
+        <input
+          type="password"
+          id="password"
+          name="password"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+          "
+          placeholder="Required more than 5 characters"
+          required
+        />
+
+        <button
+          id="register"
+          style="
+            width: 100%;
+            padding: 10px;
+            background-color: #275231;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          "
+        >
+          Register
+        </button>
+        <p style="margin-left: 140px">OR</p>
+
+        <div style="display: flex; justify-content: center">
+          <button
+            id="login"
+            style="
+              padding: 10px 20px;
+              background-color: #28a745;
+              color: white;
+              border: none;
+              border-radius: 5px;
+              cursor: pointer;
+            "
+          >
+            Login
+          </button>
+        </div>
+      </form>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
